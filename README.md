@@ -1,4 +1,4 @@
-# Analisis Transaksi Keuangan dan Indikasi Rekening Penampung Judi Online (Excel)
+# Analisis Transaksi Keuangan dan Indikasi Rekening Penampung Judi Online 2026 (Excel)
 
 ## Tentang project ini
 
